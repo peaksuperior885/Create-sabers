@@ -1,0 +1,29 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "pattern": [
+    "  0  ",
+    "  0  ",
+    "  1  ",
+    "  2  ",
+    "  3  "
+  ],
+  "key": {
+    "0": {
+      "item": "create:polished_rose_quartz"
+    },
+    "1": {
+      "item": "create:electron_tube"
+    },
+    "2": {
+      "item": "create:cogwheel"
+    },
+    "3": {
+      "item": "create:zinc_block"
+    }
+  },
+  "result": {
+    "item": "create_sabers:zinc_saber_white",
+    "count": 1
+  }
+}

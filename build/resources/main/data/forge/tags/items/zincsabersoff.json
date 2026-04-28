@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "create_sabers:zinc_saber_white_off",
+    "create_sabers:zinc_saber_red_off",
+    "create_sabers:zinc_saber_yellow_off",
+    "create_sabers:zinc_saber_black_off",
+    "create_sabers:zinc_saber_pink_off",
+    "create_sabers:zinc_saber_orange_off",
+    "create_sabers:zinc_saber_purple_off",
+    "create_sabers:zinc_saber_lime_off",
+    "create_sabers:zinc_saber_blue_off"
+  ]
+}

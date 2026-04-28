@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "create_sabers:copper_saber_orange"
+    },
+    {
+      "tag": "forge:coppersabersoff"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "results": [
+    {
+      "item": "create_sabers:double_copper_saber_orange"
+    }
+  ]
+}

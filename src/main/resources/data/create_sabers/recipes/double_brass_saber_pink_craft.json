@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "create_sabers:brass_saber_pink"
+    },
+    {
+      "tag": "forge:brasssabersoff"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "results": [
+    {
+      "item": "create_sabers:double_brass_saber_pink"
+    }
+  ]
+}

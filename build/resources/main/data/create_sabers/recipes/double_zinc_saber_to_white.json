@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " 1 ",
+    "345",
+    " 7 "
+  ],
+  "key": {
+    "1": {
+      "item": "minecraft:white_dye"
+    },
+    "3": {
+      "item": "minecraft:white_dye"
+    },
+    "4": {
+      "tag": "forge:doublezincsabers"
+    },
+    "5": {
+      "item": "minecraft:white_dye"
+    },
+    "7": {
+      "item": "minecraft:white_dye"
+    }
+  },
+  "result": {
+    "item": "create_sabers:double_zinc_saber_white",
+    "count": 1
+  }
+}

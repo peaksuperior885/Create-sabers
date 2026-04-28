@@ -1,0 +1,9 @@
+Manifest-Version: 1.0
+Specification-Title: create_sabers
+Specification-Vendor: Peak885
+Specification-Version: 1
+Implementation-Title: createsabers
+Implementation-Version: 1.0
+Implementation-Vendor: Peak885
+Implementation-Timestamp: 2026-04-28T16:40:51+0100
+

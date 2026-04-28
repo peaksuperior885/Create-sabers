@@ -1,0 +1,8 @@
+{
+  "parent": "create_sabers:sabers/saber_on",
+  "textures": {
+    "0": "create_sabers:block/zinc_normal",
+    "1": "create_sabers:block/red_light",
+    "particle": "create_sabers:item/zinc_normal"
+  }
+}

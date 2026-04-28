@@ -1,0 +1,8 @@
+{
+  "parent": "create_sabers:sabers/doublesaber_on",
+  "textures": {
+    "1": "create_sabers:block/brass_normal",
+    "2": "create_sabers:block/black_light",
+    "particle": "create_sabers:item/brass_normal"
+  }
+}

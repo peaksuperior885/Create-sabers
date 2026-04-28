@@ -1,0 +1,42 @@
+{
+  "saber_on": {
+    "sounds": [
+      {
+        "name": "create_sabers:on",
+        "stream": false
+      }
+    ]
+  },
+  "saber_off": {
+    "sounds": [
+      {
+        "name": "create_sabers:off",
+        "stream": false
+      }
+    ]
+  },
+  "swing1": {
+    "sounds": [
+      {
+        "name": "create_sabers:swing1",
+        "stream": false
+      }
+    ]
+  },
+  "swing2": {
+    "sounds": [
+      {
+        "name": "create_sabers:swing2",
+        "stream": false
+      }
+    ]
+  },
+  "swing3": {
+    "sounds": [
+      {
+        "name": "create_sabers:swing3",
+        "stream": false
+      }
+    ]
+  }
+}

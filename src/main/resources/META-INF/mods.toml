@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="Academic Free License v3.0"
+
+[[mods]]
+modId="create_sabers"
+version="1.3.0"
+displayName="Create Sabers"
+credits="Leroidesafk, FuzeIII, Create, The official discord link  https://discord.gg/Q6cMTJgxSj"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/create-sabers"
+logoFile="logo.png"
+authors="Leroidesafk"
+description="Create Sabers is a mod that uses the resources of Create to offer you new types of weapons. Weapons are primarily used as cosmetics, but also have different bonuses in addition to their style!"
+
+[[dependencies.create_sabers]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.create_sabers]]
+modId="create"
+mandatory=true
+versionRange="[0,)"
+ordering="NONE"
+side="BOTH"

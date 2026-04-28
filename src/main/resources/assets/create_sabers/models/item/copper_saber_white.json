@@ -1,0 +1,8 @@
+{
+  "parent": "create_sabers:sabers/saber_on",
+  "textures": {
+    "0": "create_sabers:block/copper_normal",
+    "1": "create_sabers:block/white_light",
+    "particle": "create_sabers:item/copper_normal"
+  }
+}

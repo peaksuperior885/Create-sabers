@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "create_sabers:zinc_saber_lime"
+    },
+    {
+      "tag": "forge:zincsabersoff"
+    },
+    {
+      "item": "minecraft:slime_ball"
+    }
+  ],
+  "results": [
+    {
+      "item": "create_sabers:double_zinc_saber_lime"
+    }
+  ]
+}
